@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloud Shop | Tienda online</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header><div class="wrap header"><a href="#" class="brand">Cloud<span>Shop</span></a><nav><a href="#productos">Productos</a><a href="#pedidos">Mis pedidos</a></nav></div></header>
+  <main class="wrap">
+    <section class="hero"><p class="eyebrow">TIENDA ONLINE</p><h1>Tu próxima compra, a un clic.</h1><p>Elige tus productos, crea un pedido y consulta su estado.</p></section>
+    <section id="productos"><h2>Productos</h2><div id="catalogo" class="catalogo"></div></section>
+    <div class="paneles">
+      <section class="panel" id="carrito"><h2>Tu carrito</h2><div id="lista-carrito"></div><p class="total">Total <strong id="total">0,00 €</strong></p><form id="crear-pedido"><label for="nombre">Nombre del cliente</label><input id="nombre" required maxlength="80" placeholder="Tu nombre" autocomplete="name"><button id="comprar" type="submit" disabled>Crear pedido</button></form><div id="confirmacion" role="status" aria-live="polite"></div></section>
+      <section class="panel" id="pedidos"><h2>Consulta tu pedido</h2><p class="muted">Introduce el identificador que recibiste al crear el pedido.</p><form id="consultar-pedido"><label for="pedido-id">Identificador del pedido</label><input id="pedido-id" required placeholder="PED-…"><button type="submit" class="secondary">Consultar estado</button></form><div id="resultado" role="status" aria-live="polite"></div></section>
+    </div>
+  </main>
+  <footer class="wrap">CloudShop · Práctica de AWS · <span id="modo">Pedidos de demostración guardados en este navegador</span></footer>
+</body>
+</html>
